@@ -1,18 +1,9 @@
 {
   "ClientBuild": {
-    "ImageSize": 155983872,
-    "Timestamp": 38619311
+    "ImageSize": 154566656,
+    "Timestamp": 1327875843
   },
   "Layouts": {
-    "Motor6D.Transform": {
-      "Formula": "QuaternionToMatrix3 + position",
-      "PointerOffsets": [
-        360
-      ],
-      "PositionOffset": 312,
-      "Storage": "QuaternionXyzwVector3",
-      "ValueOffset": 296
-    },
     "RunService.HeartbeatFPS": {
       "Formula": "value > 0 ? 1 / value : 0",
       "PointerOffsets": [
@@ -73,12 +64,12 @@
       "MaxNameLength": 50,
       "MaxRealAttributes": 64,
       "Mode": 0,
-      "TypeRvaBool": 149958272,
-      "TypeRvaColor3": 149959392,
-      "TypeRvaDouble": 149958592,
-      "TypeRvaFloat": 149958352,
-      "TypeRvaString": 149958672,
-      "TypeRvaVector3": 149958752
+      "TypeRvaBool": 148416368,
+      "TypeRvaColor3": 148417488,
+      "TypeRvaDouble": 148416688,
+      "TypeRvaFloat": 148416448,
+      "TypeRvaString": 148416768,
+      "TypeRvaVector3": 148416848
     },
     "BasePart": {
       "CastShadow": 288,
@@ -140,18 +131,18 @@
       "MouseIcon": 176
     },
     "ClientBuild": {
-      "ImageSize": 155983872,
-      "Timestamp": 38619311
+      "ImageSize": 154566656,
+      "Timestamp": 1327875843
     },
     "Clothing": {
       "Color3": 264,
       "Template": 232
     },
     "ColorCorrectionEffect": {
-      "Brightness": 172,
-      "Contrast": 176,
+      "Brightness": 220,
+      "Contrast": 228,
       "Enabled": 152,
-      "TintColor": 160
+      "TintColor": 208
     },
     "ColorGradingEffect": {
       "Enabled": 152,
@@ -209,7 +200,7 @@
       "BBoxMinY": 156,
       "BBoxMinZ": 160,
       "ColorData": 36,
-      "FastClusterVTableRva": 119560176,
+      "FastClusterVTableRva": 118178528,
       "FillModeByte": 17,
       "Flags2": 32,
       "MatFlags": 24,
@@ -221,17 +212,17 @@
       "TechniqueEnd": 8
     },
     "FFlagOffsets": {
-      "FFlagList": 140896360,
+      "FFlagList": 139340792,
       "FlagToValue": 32,
       "ValueGetSet": 48
     },
     "FFlags": {
-      "GameNetCompressionLodByteBudgetThresholdPct": 136795848,
-      "NextGenReplicatorEnabledWrite4": 136529472,
-      "PhysicsSenderMaxBandwidthBps": 136791208
+      "GameNetCompressionLodByteBudgetThresholdPct": 135489176,
+      "NextGenReplicatorEnabledWrite4": 135218704,
+      "PhysicsSenderMaxBandwidthBps": 135484184
     },
     "FakeDataModel": {
-      "Pointer": 150530408,
+      "Pointer": 148988776,
       "RealDataModel": 504
     },
     "GuiBase2D": {
@@ -243,7 +234,7 @@
       "BackgroundColor3": 728,
       "BackgroundTransparency": 764,
       "BorderColor3": 740,
-      "Image": 2472,
+      "Image": 2488,
       "LayoutOrder": 788,
       "Position": 680,
       "RichText": 2845,
@@ -269,8 +260,8 @@
       "HealthDisplayDistance": 380,
       "HealthDisplayType": 384,
       "HipHeight": 392,
-      "HumanoidRootPart": 1480,
-      "HumanoidState": 2224,
+      "HumanoidRootPart": 1472,
+      "HumanoidState": 2216,
       "HumanoidStateID": 32,
       "IsWalking": 2614,
       "Jump": 468,
@@ -283,22 +274,22 @@
       "MoveToPoint": 344,
       "NameDisplayDistance": 424,
       "NameOcclusion": 428,
-      "PlatformStand": 470,
+      "PlatformStand": 469,
       "PlatformStatePointer": 92349479,
-      "RequiresNeck": 471,
+      "RequiresNeck": 470,
       "RigType": 440,
       "SeatPart": 240,
-      "Sit": 472,
+      "Sit": 471,
       "TargetPoint": 320,
-      "UseJumpPower": 474,
+      "UseJumpPower": 473,
       "WalkTimer": 1008,
       "Walkspeed": 456,
-      "WalkspeedCheck": 932
+      "WalkspeedCheck": 924
     },
     "Instance": {
       "ChildrenEnd": 8,
       "ChildrenStart": 112,
-      "ClassBase": 432,
+      "ClassBase": 440,
       "ClassDescriptor": 24,
       "ClassName": 8,
       "ComponentMap": 56,
@@ -323,14 +314,14 @@
       "FogEnd": 276,
       "FogStart": 280,
       "GeographicLatitude": 284,
-      "GlobalShadows": 300,
+      "GlobalShadows": 304,
       "GradientBottom": 376,
       "GradientTop": 312,
       "LightColor": 324,
       "LightDirection": 336,
       "MoonPosition": 364,
       "OutdoorAmbient": 232,
-      "Sky": 432,
+      "Sky": 440,
       "Source": 348,
       "SunPosition": 352
     },
@@ -343,25 +334,25 @@
       "Hash": 392
     },
     "LuauVm": {
-      "GcTt": 0,
-      "GlobalPages": 816,
+      "GcTt": 1,
+      "GlobalPages": 424,
       "NodeKey": 16,
       "NodeKeyTt": 12,
       "NodeStride": 32,
       "NodeValTt": 12,
       "PageBlockSize": 36,
       "PageSize": 32,
-      "StateGlobal": 96,
-      "StateGt": 120,
-      "StateSlot": 960,
-      "StateVariant": 2,
-      "StrtHash": 56,
-      "StrtNuse": 64,
-      "StrtSize": 44,
+      "StateGlobal": 104,
+      "StateGt": 80,
+      "StateSlot": 1048,
+      "StateVariant": 3,
+      "StrtHash": 16,
+      "StrtNuse": 24,
+      "StrtSize": 28,
       "TStringData": 24,
       "TStringLen": 20,
       "TStringNext": 8,
-      "TableLsizenode": 5,
+      "TableLsizenode": 4,
       "TableNode": 40,
       "TagString": 5,
       "TagTable": 6
@@ -425,15 +416,161 @@
     "Motor6D": {
       "ChildName": 272,
       "ParentName": 256,
-      "Transform": 296,
-      "TransformObject": 360,
-      "TransformPosition": 312
+      "Transform": 296
+    },
+    "MouseHit": {
+      "CFramePosition": 36,
+      "CFramePositionX": 36,
+      "CFramePositionY": 40,
+      "CFramePositionZ": 44,
+      "CFrameRotation": 0,
+      "CFrameSize": 48,
+      "ControlActive": 0,
+      "ControlCFrame": 16,
+      "ControlCalls": 64,
+      "ControlMouseProp": 8,
+      "ControlSequence": 4,
+      "ControlSize": 72,
+      "DescriptorGetImpl": 176,
+      "DescriptorName": 8,
+      "DescriptorVtableRva": 116498672,
+      "GetImplCallback": 8,
+      "GetImplNameLiteral": 16,
+      "GetImplVtableGetValue": 24,
+      "GetImplVtableRva": 116496632,
+      "GetValueAdapterRva": 7879312,
+      "GetterRva": 9936080,
+      "HitDescriptorRva": 139454576,
+      "ImageSize": 154566656,
+      "ImageTimestamp": 1327875843,
+      "LowerHitDescriptorRva": 139457040,
+      "MouseProp": 152,
+      "NameStringCapacity": 24,
+      "NameStringLength": 16,
+      "NameStringStorage": 0,
+      "PlayerMouse": 4728,
+      "StubOriginalImmediate": 90,
+      "StubSize": 98,
+      "StubStateImmediate": 2
+    },
+    "MouseOrigin": {
+      "CFramePosition": 36,
+      "CFramePositionX": 36,
+      "CFramePositionY": 40,
+      "CFramePositionZ": 44,
+      "CFrameRotation": 0,
+      "CFrameSize": 48,
+      "ControlActive": 0,
+      "ControlBusy": 96,
+      "ControlCalls": 64,
+      "ControlEntries": 72,
+      "ControlInactive": 80,
+      "ControlLastMouse": 104,
+      "ControlMouseProp": 8,
+      "ControlNullResult": 112,
+      "ControlSequence": 4,
+      "ControlSize": 120,
+      "ControlValue": 16,
+      "ControlWrongMouse": 88,
+      "DescriptorGetImpl": 176,
+      "DescriptorName": 8,
+      "DescriptorRva": 139455200,
+      "DescriptorVtableRva": 116498672,
+      "GetImplCallback": 8,
+      "GetImplNameLiteral": 16,
+      "GetImplVtableGetValue": 24,
+      "GetImplVtableRva": 116496632,
+      "GetValueAdapterRva": 7879312,
+      "GetterRva": 9934480,
+      "ImageSize": 154566656,
+      "ImageTimestamp": 1327875843,
+      "MouseProp": 152,
+      "NameStringCapacity": 24,
+      "NameStringLength": 16,
+      "NameStringStorage": 0,
+      "PlayerMouse": 4728,
+      "StubOriginalImmediate": 125,
+      "StubSize": 133,
+      "StubStateImmediate": 2
     },
     "MouseService": {
       "InputObject": 216,
       "InputObject2": 232,
       "MousePosition": 172,
       "SensitivityPointer": 0
+    },
+    "MouseTarget": {
+      "ControlActive": 0,
+      "ControlBusy": 96,
+      "ControlCalls": 64,
+      "ControlEntries": 72,
+      "ControlInactive": 80,
+      "ControlLastMouse": 104,
+      "ControlMouseProp": 8,
+      "ControlNullResult": 112,
+      "ControlSequence": 4,
+      "ControlSize": 120,
+      "ControlValue": 16,
+      "ControlWrongMouse": 88,
+      "DescriptorGetImpl": 184,
+      "DescriptorName": 8,
+      "DescriptorRva": 139455408,
+      "DescriptorVtableRva": 116497216,
+      "GetImplCallback": 8,
+      "GetImplNameLiteral": 16,
+      "GetImplVtableGetValue": 24,
+      "GetImplVtableRva": 116496440,
+      "GetValueAdapterRva": 7879584,
+      "GetterRva": 9934528,
+      "ImageSize": 154566656,
+      "ImageTimestamp": 1327875843,
+      "LowerDescriptorRva": 139457248,
+      "MouseProp": 152,
+      "NameStringCapacity": 24,
+      "NameStringLength": 16,
+      "NameStringStorage": 0,
+      "PlayerMouse": 4728,
+      "StubOriginalImmediate": 100,
+      "StubSize": 108,
+      "StubStateImmediate": 2,
+      "TargetPointerSize": 8
+    },
+    "MouseUnitRay": {
+      "ControlActive": 0,
+      "ControlBusy": 96,
+      "ControlCalls": 64,
+      "ControlEntries": 72,
+      "ControlInactive": 80,
+      "ControlLastMouse": 104,
+      "ControlMouseProp": 8,
+      "ControlNullResult": 112,
+      "ControlSequence": 4,
+      "ControlSize": 120,
+      "ControlValue": 16,
+      "ControlWrongMouse": 88,
+      "DescriptorGetImpl": 176,
+      "DescriptorName": 8,
+      "DescriptorRva": 139455792,
+      "DescriptorVtableRva": 116497824,
+      "GetImplCallback": 8,
+      "GetImplNameLiteral": 16,
+      "GetImplVtableGetValue": 24,
+      "GetImplVtableRva": 116496824,
+      "GetValueAdapterRva": 7879312,
+      "GetterRva": 9935296,
+      "ImageSize": 154566656,
+      "ImageTimestamp": 1327875843,
+      "MouseProp": 152,
+      "NameStringCapacity": 24,
+      "NameStringLength": 16,
+      "NameStringStorage": 0,
+      "PlayerMouse": 4728,
+      "RayDirection": 12,
+      "RayOrigin": 0,
+      "RaySize": 24,
+      "StubOriginalImmediate": 118,
+      "StubSize": 126,
+      "StubStateImmediate": 2
     },
     "ParticleEmitter": {
       "Acceleration": 456,
@@ -462,14 +599,14 @@
       "MaxZoomDistance": 880,
       "MinZoomDistance": 884,
       "ModelInstance": 672,
-      "Mouse": 4592,
+      "Mouse": 4728,
       "NameDisplayDistance": 944,
       "Team": 736,
       "TeamColor": 952,
       "UserId": 792
     },
     "PlayerConfigurer": {
-      "Pointer": 149260072
+      "Pointer": 147712728
     },
     "PlayerMouse": {
       "Icon": 176,
@@ -480,7 +617,7 @@
       "AssemblyLinearVelocity": 224,
       "Flags": 446,
       "Material": 590,
-      "Owner": 536,
+      "Owner": 544,
       "Position": 212,
       "Rotation": 176,
       "Size": 452,
@@ -505,10 +642,10 @@
     "RaycastSilentAim": {
       "DescriptorBoundFnOffset": 176,
       "DescriptorNamePtrOffset": 8,
-      "FindPartOnRayDescriptorRva": 141605856,
-      "FindPartOnRayWithIgnoreListDescriptorRva": 141606080,
-      "FindPartOnRayWithWhitelistDescriptorRva": 141606304,
-      "RaycastDescriptorRva": 141602880
+      "FindPartOnRayDescriptorRva": 140052352,
+      "FindPartOnRayWithIgnoreListDescriptorRva": 140052576,
+      "FindPartOnRayWithWhitelistDescriptorRva": 140052800,
+      "RaycastDescriptorRva": 140049376
     },
     "RenderJob": {
       "FakeDataModel": 408,
@@ -525,6 +662,38 @@
       "HeartbeatFPS": 136,
       "HeartbeatFrameTime": 136,
       "HeartbeatTask": 216
+    },
+    "ScreenPointRay": {
+      "ControlActive": 0,
+      "ControlBusy": 96,
+      "ControlCalls": 64,
+      "ControlCamera": 8,
+      "ControlEntries": 72,
+      "ControlInactive": 80,
+      "ControlLastCamera": 104,
+      "ControlNullResult": 112,
+      "ControlRay": 16,
+      "ControlSequence": 4,
+      "ControlSize": 120,
+      "ControlWrongCamera": 88,
+      "DescriptorRva": 139978064,
+      "DescriptorVtableRva": 116830704,
+      "HandlerRva": 53555712,
+      "ImageSize": 154566656,
+      "ImageTimestamp": 1327875843,
+      "MemberAdjustment": 184,
+      "MemberFunction": 176,
+      "Name": 8,
+      "NameStringCapacity": 24,
+      "NameStringLength": 16,
+      "NameStringStorage": 0,
+      "RayDirection": 12,
+      "RayOrigin": 0,
+      "RaySize": 24,
+      "StubOriginalImmediate": 118,
+      "StubSize": 126,
+      "StubStateImmediate": 2,
+      "ViewportHandlerRva": 53555824
     },
     "Script": {
       "ByteCode": 376,
@@ -548,9 +717,9 @@
       "RenderViewAltB": 3152,
       "VisualEnginePtrAltA": 143928888,
       "VisualEnginePtrAltB": 143928888,
-      "WrapContextPtr": 400,
-      "WrapContextPtrAlt": 448,
-      "WrapDevicePtr": 392
+      "WrapContextPtr": 392,
+      "WrapContextPtrAlt": 440,
+      "WrapDevicePtr": 384
     },
     "Sky": {
       "MoonAngularSize": 556,
@@ -567,14 +736,14 @@
       "SunTextureId": 512
     },
     "Sound": {
-      "IsPlaying": 304,
-      "Looped": 301,
-      "PlaybackSpeed": 268,
-      "RollOffMaxDistance": 272,
-      "RollOffMinDistance": 276,
+      "IsPlaying": 280,
+      "Looped": 277,
+      "PlaybackSpeed": 252,
+      "RollOffMaxDistance": 256,
+      "RollOffMinDistance": 260,
       "SoundGroup": 208,
       "SoundId": 176,
-      "Volume": 288
+      "Volume": 272
     },
     "SpawnLocation": {
       "AllowTeamChangeOnTouch": 472,
@@ -612,7 +781,7 @@
       "JobName": 24,
       "JobStart": 200,
       "MaxFPS": 176,
-      "Pointer": 150070280
+      "Pointer": 148528536
     },
     "Team": {
       "BrickColor": 160
@@ -653,17 +822,26 @@
       "TurnSpeed": 544
     },
     "ViewportRay": {
-      "DescriptorRva": 141532000,
-      "DescriptorVtableRva": 118214992,
-      "HandlerRva": 55089200,
+      "ControlActive": 0,
+      "ControlCalls": 24,
+      "ControlCamera": 8,
+      "ControlPoint": 16,
+      "ControlSequence": 4,
+      "ControlSize": 32,
+      "DescriptorRva": 139978496,
+      "DescriptorVtableRva": 116830704,
+      "HandlerRva": 53555824,
       "MemberAdjustment": 184,
       "MemberFunction": 176,
-      "Name": 8
+      "Name": 8,
+      "StubOriginalImmediate": 71,
+      "StubSize": 79,
+      "StubStateImmediate": 2
     },
     "VisualEngine": {
       "Dimensions": 2832,
       "FakeDataModel": 2800,
-      "Pointer": 144775176,
+      "Pointer": 143223704,
       "RenderView": 3152,
       "ViewMatrix": 432
     },
@@ -693,5 +871,5 @@
       "worldStepsPerSec": 2152
     }
   },
-  "Version": "version-4ea8e85481e34f46"
+  "Version": "version-2c6fd5e09aaf4cfa"
 }
