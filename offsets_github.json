@@ -32,7 +32,7 @@
       "Clip": 352,
       "IsPlaying": 204,
       "Looped": 205,
-      "LoopedSet": 2577,
+      "LoopedSet": 2625,
       "Speed": 188,
       "TimePosition": 192
     },
@@ -222,7 +222,7 @@
       "PhysicsSenderMaxBandwidthBps": 135484184
     },
     "FakeDataModel": {
-      "Pointer": 148848224,
+      "Pointer": 148988776,
       "RealDataModel": 504
     },
     "GuiBase2D": {
@@ -260,8 +260,8 @@
       "HealthDisplayDistance": 380,
       "HealthDisplayType": 384,
       "HipHeight": 392,
-      "HumanoidRootPart": 1480,
-      "HumanoidState": 2224,
+      "HumanoidRootPart": 1488,
+      "HumanoidState": 2216,
       "HumanoidStateID": 32,
       "IsWalking": 2614,
       "Jump": 468,
@@ -284,7 +284,7 @@
       "UseJumpPower": 473,
       "WalkTimer": 1008,
       "Walkspeed": 456,
-      "WalkspeedCheck": 932
+      "WalkspeedCheck": 924
     },
     "Instance": {
       "ChildrenEnd": 8,
@@ -321,7 +321,7 @@
       "LightDirection": 336,
       "MoonPosition": 364,
       "OutdoorAmbient": 232,
-      "Sky": 432,
+      "Sky": 440,
       "Source": 348,
       "SunPosition": 352
     },
@@ -448,6 +448,7 @@
       "NameStringCapacity": 24,
       "NameStringLength": 16,
       "NameStringStorage": 0,
+      "PlayerMouse": 4728,
       "StubOriginalImmediate": 90,
       "StubSize": 98,
       "StubStateImmediate": 2
@@ -487,6 +488,7 @@
       "NameStringCapacity": 24,
       "NameStringLength": 16,
       "NameStringStorage": 0,
+      "PlayerMouse": 4728,
       "StubOriginalImmediate": 125,
       "StubSize": 133,
       "StubStateImmediate": 2
@@ -527,6 +529,7 @@
       "NameStringCapacity": 24,
       "NameStringLength": 16,
       "NameStringStorage": 0,
+      "PlayerMouse": 4728,
       "StubOriginalImmediate": 100,
       "StubSize": 108,
       "StubStateImmediate": 2,
@@ -561,6 +564,7 @@
       "NameStringCapacity": 24,
       "NameStringLength": 16,
       "NameStringStorage": 0,
+      "PlayerMouse": 4728,
       "RayDirection": 12,
       "RayOrigin": 0,
       "RaySize": 24,
@@ -595,7 +599,7 @@
       "MaxZoomDistance": 880,
       "MinZoomDistance": 884,
       "ModelInstance": 672,
-      "Mouse": 4592,
+      "Mouse": 4728,
       "NameDisplayDistance": 944,
       "Team": 736,
       "TeamColor": 952,
@@ -613,7 +617,7 @@
       "AssemblyLinearVelocity": 224,
       "Flags": 446,
       "Material": 590,
-      "Owner": 536,
+      "Owner": 544,
       "Position": 212,
       "Rotation": 176,
       "Size": 452,
