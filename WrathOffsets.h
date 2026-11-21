@@ -3,8 +3,8 @@
 // Wrath Dumper
 // Roblox Version : version-2c6fd5e09aaf4cfa
 // Build Stamp    : 0x4F25C703  Image Size : 0x9368000
-// Total Offsets  : 676
-// Generated      : 2026-11-18 00:10:07
+// Total Offsets  : 672
+// Generated      : 2026-11-21 15:23:21
 // Dump Time      : 5.27 seconds
 
 #include <cstdint>
@@ -238,7 +238,7 @@ namespace Offsets {
     }
 
     namespace FakeDataModel {
-        inline constexpr uintptr_t Pointer = 0x8E16368;
+        inline constexpr uintptr_t Pointer = 0x8DF3E60;
         inline constexpr uintptr_t RealDataModel = 0x1F8;
     }
 
@@ -252,7 +252,7 @@ namespace Offsets {
         inline constexpr uintptr_t BackgroundColor3 = 0x2D8;
         inline constexpr uintptr_t BackgroundTransparency = 0x2FC;
         inline constexpr uintptr_t BorderColor3 = 0x2E4;
-        inline constexpr uintptr_t Image = 0x9B8;
+        inline constexpr uintptr_t Image = 0x9A8;
         inline constexpr uintptr_t LayoutOrder = 0x314;
         inline constexpr uintptr_t Position = 0x2A8;
         inline constexpr uintptr_t RichText = 0xB1D;
@@ -279,8 +279,8 @@ namespace Offsets {
         inline constexpr uintptr_t HealthDisplayDistance = 0x17C;
         inline constexpr uintptr_t HealthDisplayType = 0x180;
         inline constexpr uintptr_t HipHeight = 0x188;
-        inline constexpr uintptr_t HumanoidRootPart = 0x5C0;
-        inline constexpr uintptr_t HumanoidState = 0x8A8;
+        inline constexpr uintptr_t HumanoidRootPart = 0x5C8;
+        inline constexpr uintptr_t HumanoidState = 0x8B0;
         inline constexpr uintptr_t HumanoidStateID = 0x20;
         inline constexpr uintptr_t IsWalking = 0xA36;
         inline constexpr uintptr_t Jump = 0x1D4;
@@ -303,7 +303,7 @@ namespace Offsets {
         inline constexpr uintptr_t UseJumpPower = 0x1D9;
         inline constexpr uintptr_t WalkTimer = 0x3F0;
         inline constexpr uintptr_t Walkspeed = 0x1C8;
-        inline constexpr uintptr_t WalkspeedCheck = 0x39C;
+        inline constexpr uintptr_t WalkspeedCheck = 0x3A4;
     }
 
     namespace Instance {
@@ -343,7 +343,7 @@ namespace Offsets {
         inline constexpr uintptr_t LightDirection = 0x150;
         inline constexpr uintptr_t MoonPosition = 0x16C;
         inline constexpr uintptr_t OutdoorAmbient = 0xE8;
-        inline constexpr uintptr_t Sky = 0x1B8;
+        inline constexpr uintptr_t Sky = 0x1B0;
         inline constexpr uintptr_t Source = 0x15C;
         inline constexpr uintptr_t SunPosition = 0x160;
     }
@@ -359,25 +359,25 @@ namespace Offsets {
     }
 
     namespace LuauVm {
-        inline constexpr uintptr_t GcTt = 0x1;
-        inline constexpr uintptr_t GlobalPages = 0x1A8;
+        inline constexpr uintptr_t GcTt = 0x0;
+        inline constexpr uintptr_t GlobalPages = 0x330;
         inline constexpr uintptr_t NodeKey = 0x10;
         inline constexpr uintptr_t NodeKeyTt = 0xC;
         inline constexpr uintptr_t NodeStride = 0x20;
         inline constexpr uintptr_t NodeValTt = 0xC;
         inline constexpr uintptr_t PageBlockSize = 0x24;
         inline constexpr uintptr_t PageSize = 0x20;
-        inline constexpr uintptr_t StateGlobal = 0x68;
-        inline constexpr uintptr_t StateGt = 0x50;
-        inline constexpr uintptr_t StateSlot = 0x418;
-        inline constexpr uintptr_t StateVariant = 0x3;
-        inline constexpr uintptr_t StrtHash = 0x10;
-        inline constexpr uintptr_t StrtNuse = 0x18;
-        inline constexpr uintptr_t StrtSize = 0x1C;
+        inline constexpr uintptr_t StateGlobal = 0x60;
+        inline constexpr uintptr_t StateGt = 0x78;
+        inline constexpr uintptr_t StateSlot = 0x3C0;
+        inline constexpr uintptr_t StateVariant = 0x2;
+        inline constexpr uintptr_t StrtHash = 0x38;
+        inline constexpr uintptr_t StrtNuse = 0x40;
+        inline constexpr uintptr_t StrtSize = 0x2C;
         inline constexpr uintptr_t TStringData = 0x18;
         inline constexpr uintptr_t TStringLen = 0x14;
         inline constexpr uintptr_t TStringNext = 0x8;
-        inline constexpr uintptr_t TableLsizenode = 0x4;
+        inline constexpr uintptr_t TableLsizenode = 0x5;
         inline constexpr uintptr_t TableNode = 0x28;
         inline constexpr uintptr_t TagString = 0x5;
         inline constexpr uintptr_t TagTable = 0x6;
@@ -482,7 +482,6 @@ namespace Offsets {
         inline constexpr uintptr_t NameStringCapacity = 0x18;
         inline constexpr uintptr_t NameStringLength = 0x10;
         inline constexpr uintptr_t NameStringStorage = 0x0;
-        inline constexpr uintptr_t PlayerMouse = 0x1278;
         inline constexpr uintptr_t StubOriginalImmediate = 0x5A;
         inline constexpr uintptr_t StubSize = 0x62;
         inline constexpr uintptr_t StubStateImmediate = 0x2;
@@ -523,7 +522,6 @@ namespace Offsets {
         inline constexpr uintptr_t NameStringCapacity = 0x18;
         inline constexpr uintptr_t NameStringLength = 0x10;
         inline constexpr uintptr_t NameStringStorage = 0x0;
-        inline constexpr uintptr_t PlayerMouse = 0x1278;
         inline constexpr uintptr_t StubOriginalImmediate = 0x7D;
         inline constexpr uintptr_t StubSize = 0x85;
         inline constexpr uintptr_t StubStateImmediate = 0x2;
@@ -566,7 +564,6 @@ namespace Offsets {
         inline constexpr uintptr_t NameStringCapacity = 0x18;
         inline constexpr uintptr_t NameStringLength = 0x10;
         inline constexpr uintptr_t NameStringStorage = 0x0;
-        inline constexpr uintptr_t PlayerMouse = 0x1278;
         inline constexpr uintptr_t StubOriginalImmediate = 0x64;
         inline constexpr uintptr_t StubSize = 0x6C;
         inline constexpr uintptr_t StubStateImmediate = 0x2;
@@ -602,7 +599,6 @@ namespace Offsets {
         inline constexpr uintptr_t NameStringCapacity = 0x18;
         inline constexpr uintptr_t NameStringLength = 0x10;
         inline constexpr uintptr_t NameStringStorage = 0x0;
-        inline constexpr uintptr_t PlayerMouse = 0x1278;
         inline constexpr uintptr_t RayDirection = 0xC;
         inline constexpr uintptr_t RayOrigin = 0x0;
         inline constexpr uintptr_t RaySize = 0x18;
@@ -639,7 +635,7 @@ namespace Offsets {
         inline constexpr uintptr_t MaxZoomDistance = 0x370;
         inline constexpr uintptr_t MinZoomDistance = 0x374;
         inline constexpr uintptr_t ModelInstance = 0x2A0;
-        inline constexpr uintptr_t Mouse = 0x1278;
+        inline constexpr uintptr_t Mouse = 0x11F0;
         inline constexpr uintptr_t NameDisplayDistance = 0x3B0;
         inline constexpr uintptr_t Team = 0x2E0;
         inline constexpr uintptr_t TeamColor = 0x3B8;
@@ -660,7 +656,7 @@ namespace Offsets {
         inline constexpr uintptr_t AssemblyLinearVelocity = 0xE0;
         inline constexpr uintptr_t Flags = 0x1BE;
         inline constexpr uintptr_t Material = 0x24E;
-        inline constexpr uintptr_t Owner = 0x220;
+        inline constexpr uintptr_t Owner = 0x218;
         inline constexpr uintptr_t Position = 0xD4;
         inline constexpr uintptr_t Rotation = 0xB0;
         inline constexpr uintptr_t Size = 0x1C4;
