@@ -238,7 +238,7 @@ namespace Offsets {
     }
 
     namespace FakeDataModel {
-        inline constexpr uintptr_t Pointer = 0x8F64F10;
+        inline constexpr uintptr_t Pointer = 0x8F87688;
         inline constexpr uintptr_t RealDataModel = 0x1F8;
     }
 
@@ -279,7 +279,7 @@ namespace Offsets {
         inline constexpr uintptr_t HealthDisplayDistance = 0x17C;
         inline constexpr uintptr_t HealthDisplayType = 0x180;
         inline constexpr uintptr_t HipHeight = 0x188;
-        inline constexpr uintptr_t HumanoidRootPart = 0x5C8;
+        inline constexpr uintptr_t HumanoidRootPart = 0x5D0;
         inline constexpr uintptr_t HumanoidState = 0x8B0;
         inline constexpr uintptr_t HumanoidStateID = 0x20;
         inline constexpr uintptr_t IsWalking = 0xA36;
@@ -634,12 +634,12 @@ namespace Offsets {
         inline constexpr uintptr_t LocaleId = 0x740;
         inline constexpr uintptr_t MaxZoomDistance = 0x370;
         inline constexpr uintptr_t MinZoomDistance = 0x374;
-        inline constexpr uintptr_t ModelInstance = 0x2A0;
-        inline constexpr uintptr_t Mouse = 0x11F0;
+        inline constexpr uintptr_t ModelInstance = 0x2C0;
+        inline constexpr uintptr_t Mouse = 0x1330;
         inline constexpr uintptr_t NameDisplayDistance = 0x3B0;
         inline constexpr uintptr_t Team = 0x2E0;
         inline constexpr uintptr_t TeamColor = 0x3B8;
-        inline constexpr uintptr_t UserId = 0x318;
+        inline constexpr uintptr_t UserId = 0x338;
     }
 
     namespace PlayerConfigurer {

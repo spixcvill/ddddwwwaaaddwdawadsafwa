@@ -205,7 +205,7 @@
       "PhysicsSenderMaxBandwidthBps": 137035952
     },
     "FakeDataModel": {
-      "Pointer": 150359824,
+      "Pointer": 150501000,
       "RealDataModel": 504
     },
     "GuiBase2D": {
@@ -243,7 +243,7 @@
       "HealthDisplayDistance": 380,
       "HealthDisplayType": 384,
       "HipHeight": 392,
-      "HumanoidRootPart": 1480,
+      "HumanoidRootPart": 1488,
       "HumanoidState": 2224,
       "HumanoidStateID": 32,
       "IsWalking": 2614,
@@ -577,12 +577,12 @@
       "LocaleId": 1856,
       "MaxZoomDistance": 880,
       "MinZoomDistance": 884,
-      "ModelInstance": 672,
-      "Mouse": 4592,
+      "ModelInstance": 704,
+      "Mouse": 4912,
       "NameDisplayDistance": 944,
       "Team": 736,
       "TeamColor": 952,
-      "UserId": 792
+      "UserId": 824
     },
     "PlayerConfigurer": {
       "Pointer": 149221000
