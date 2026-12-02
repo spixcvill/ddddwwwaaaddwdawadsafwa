@@ -143,16 +143,16 @@
     "DataModel": {
       "CreatorId": 400,
       "GameId": 408,
-      "GameLoaded": 1464,
-      "JobId": 264,
+      "GameLoaded": 1568,
+      "JobId": 312,
       "PlaceId": 416,
       "PlaceVersion": 444,
-      "PrimitiveCount": 1072,
-      "ScriptContext": 1120,
-      "ServerIP": 1440,
-      "ToRenderView1": 472,
-      "ToRenderView2": 8,
-      "ToRenderView3": 40,
+      "PrimitiveCount": 1176,
+      "ScriptContext": 1224,
+      "ServerIP": 1544,
+      "ToRenderView1": 576,
+      "ToRenderView2": 32,
+      "ToRenderView3": 88,
       "Workspace": 360
     },
     "DepthOfFieldEffect": {
@@ -205,7 +205,7 @@
       "PhysicsSenderMaxBandwidthBps": 137035952
     },
     "FakeDataModel": {
-      "Pointer": 150501000,
+      "Pointer": 150359824,
       "RealDataModel": 504
     },
     "GuiBase2D": {
@@ -285,28 +285,28 @@
       "Loop": 180
     },
     "Lighting": {
-      "Ambient": 192,
-      "Brightness": 264,
-      "ClockTime": 184,
-      "ColorShift_Bottom": 204,
-      "ColorShift_Top": 216,
-      "EnvironmentDiffuseScale": 268,
-      "EnvironmentSpecularScale": 272,
-      "ExposureCompensation": 276,
-      "FogColor": 228,
-      "FogEnd": 284,
-      "FogStart": 288,
+      "Ambient": 184,
+      "Brightness": 256,
+      "ClockTime": 176,
+      "ColorShift_Bottom": 196,
+      "ColorShift_Top": 208,
+      "EnvironmentDiffuseScale": 260,
+      "EnvironmentSpecularScale": 264,
+      "ExposureCompensation": 268,
+      "FogColor": 220,
+      "FogEnd": 276,
+      "FogStart": 280,
       "GeographicLatitude": 284,
-      "GlobalShadows": 308,
-      "GradientBottom": 384,
-      "GradientTop": 320,
-      "LightColor": 332,
-      "LightDirection": 344,
-      "MoonPosition": 372,
-      "OutdoorAmbient": 240,
-      "Sky": 440,
-      "Source": 356,
-      "SunPosition": 360
+      "GlobalShadows": 300,
+      "GradientBottom": 376,
+      "GradientTop": 312,
+      "LightColor": 324,
+      "LightDirection": 336,
+      "MoonPosition": 364,
+      "OutdoorAmbient": 232,
+      "Sky": 432,
+      "Source": 348,
+      "SunPosition": 352
     },
     "LinearVelocity": {
       "VectorVelocity": 556
@@ -431,7 +431,6 @@
       "NameStringCapacity": 24,
       "NameStringLength": 16,
       "NameStringStorage": 0,
-      "PlayerMouse": 4912,
       "StubOriginalImmediate": 90,
       "StubSize": 98,
       "StubStateImmediate": 2
@@ -471,7 +470,6 @@
       "NameStringCapacity": 24,
       "NameStringLength": 16,
       "NameStringStorage": 0,
-      "PlayerMouse": 4912,
       "StubOriginalImmediate": 125,
       "StubSize": 133,
       "StubStateImmediate": 2
@@ -512,7 +510,6 @@
       "NameStringCapacity": 24,
       "NameStringLength": 16,
       "NameStringStorage": 0,
-      "PlayerMouse": 4912,
       "StubOriginalImmediate": 100,
       "StubSize": 108,
       "StubStateImmediate": 2,
@@ -547,7 +544,6 @@
       "NameStringCapacity": 24,
       "NameStringLength": 16,
       "NameStringStorage": 0,
-      "PlayerMouse": 4912,
       "RayDirection": 12,
       "RayOrigin": 0,
       "RaySize": 24,
@@ -567,26 +563,26 @@
       "Rotation": 492,
       "Speed": 500,
       "SpreadAngle": 508,
-      "Texture": 424,
+      "Texture": 440,
       "TimeScale": 580,
       "VelocityInheritance": 584,
       "ZOffset": 588
     },
     "Player": {
-      "AccountAge": 1188,
-      "CameraMode": 1208,
-      "DisplayName": 608,
-      "HealthDisplayDistance": 1248,
+      "AccountAge": 868,
+      "CameraMode": 888,
+      "DisplayName": 288,
+      "HealthDisplayDistance": 928,
       "LocalPlayer": 280,
-      "LocaleId": 2176,
-      "MaxZoomDistance": 1200,
-      "MinZoomDistance": 1204,
-      "ModelInstance": 992,
-      "Mouse": 4912,
-      "NameDisplayDistance": 1264,
-      "Team": 1056,
-      "TeamColor": 1272,
-      "UserId": 1112
+      "LocaleId": 1856,
+      "MaxZoomDistance": 880,
+      "MinZoomDistance": 884,
+      "ModelInstance": 672,
+      "Mouse": 4592,
+      "NameDisplayDistance": 944,
+      "Team": 736,
+      "TeamColor": 952,
+      "UserId": 792
     },
     "PlayerConfigurer": {
       "Pointer": 149221000
@@ -775,7 +771,7 @@
       "WaterReflectance": 488,
       "WaterTransparency": 492,
       "WaterWaveSize": 496,
-      "WaterWaveSpeed": 492
+      "WaterWaveSpeed": 500
     },
     "Textures": {
       "Decal_Texture": 456,
@@ -788,10 +784,10 @@
       "ManualActivationOnly": 1186,
       "RequiresHandle": 1187,
       "TextureId": 840,
-      "Tooltip": 1112
+      "Tooltip": 1104
     },
     "UnionOperation": {
-      "AssetId": 760
+      "AssetId": 736
     },
     "UserInputService": {
       "WindowInputState": 648

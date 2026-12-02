@@ -3,9 +3,9 @@
 // Wrath Dumper
 // Roblox Version : version-a6be0dc9d0dd480e
 // Build Stamp    : 0xD9A40754  Image Size : 0x94D4000
-// Total Offsets  : 675
-// Generated      : 2026-12-02 10:26:56
-// Dump Time      : 5.97 seconds
+// Total Offsets  : 671
+// Generated      : 2026-12-02 10:30:11
+// Dump Time      : 5.33 seconds
 
 #include <cstdint>
 #include <string>
@@ -170,16 +170,16 @@ namespace Offsets {
     namespace DataModel {
         inline constexpr uintptr_t CreatorId = 0x190;
         inline constexpr uintptr_t GameId = 0x198;
-        inline constexpr uintptr_t GameLoaded = 0x5B8;
-        inline constexpr uintptr_t JobId = 0x108;
+        inline constexpr uintptr_t GameLoaded = 0x620;
+        inline constexpr uintptr_t JobId = 0x138;
         inline constexpr uintptr_t PlaceId = 0x1A0;
         inline constexpr uintptr_t PlaceVersion = 0x1BC;
-        inline constexpr uintptr_t PrimitiveCount = 0x430;
-        inline constexpr uintptr_t ScriptContext = 0x460;
-        inline constexpr uintptr_t ServerIP = 0x5A0;
-        inline constexpr uintptr_t ToRenderView1 = 0x1D8;
-        inline constexpr uintptr_t ToRenderView2 = 0x8;
-        inline constexpr uintptr_t ToRenderView3 = 0x28;
+        inline constexpr uintptr_t PrimitiveCount = 0x498;
+        inline constexpr uintptr_t ScriptContext = 0x4C8;
+        inline constexpr uintptr_t ServerIP = 0x608;
+        inline constexpr uintptr_t ToRenderView1 = 0x240;
+        inline constexpr uintptr_t ToRenderView2 = 0x20;
+        inline constexpr uintptr_t ToRenderView3 = 0x58;
         inline constexpr uintptr_t Workspace = 0x168;
     }
 
@@ -238,7 +238,7 @@ namespace Offsets {
     }
 
     namespace FakeDataModel {
-        inline constexpr uintptr_t Pointer = 0x8F87688;
+        inline constexpr uintptr_t Pointer = 0x8F64F10;
         inline constexpr uintptr_t RealDataModel = 0x1F8;
     }
 
@@ -324,28 +324,28 @@ namespace Offsets {
     }
 
     namespace Lighting {
-        inline constexpr uintptr_t Ambient = 0xC0;
-        inline constexpr uintptr_t Brightness = 0x108;
-        inline constexpr uintptr_t ClockTime = 0xB8;
-        inline constexpr uintptr_t ColorShift_Bottom = 0xCC;
-        inline constexpr uintptr_t ColorShift_Top = 0xD8;
-        inline constexpr uintptr_t EnvironmentDiffuseScale = 0x10C;
-        inline constexpr uintptr_t EnvironmentSpecularScale = 0x110;
-        inline constexpr uintptr_t ExposureCompensation = 0x114;
-        inline constexpr uintptr_t FogColor = 0xE4;
-        inline constexpr uintptr_t FogEnd = 0x11C;
-        inline constexpr uintptr_t FogStart = 0x120;
+        inline constexpr uintptr_t Ambient = 0xB8;
+        inline constexpr uintptr_t Brightness = 0x100;
+        inline constexpr uintptr_t ClockTime = 0xB0;
+        inline constexpr uintptr_t ColorShift_Bottom = 0xC4;
+        inline constexpr uintptr_t ColorShift_Top = 0xD0;
+        inline constexpr uintptr_t EnvironmentDiffuseScale = 0x104;
+        inline constexpr uintptr_t EnvironmentSpecularScale = 0x108;
+        inline constexpr uintptr_t ExposureCompensation = 0x10C;
+        inline constexpr uintptr_t FogColor = 0xDC;
+        inline constexpr uintptr_t FogEnd = 0x114;
+        inline constexpr uintptr_t FogStart = 0x118;
         inline constexpr uintptr_t GeographicLatitude = 0x11C;
-        inline constexpr uintptr_t GlobalShadows = 0x134;
-        inline constexpr uintptr_t GradientBottom = 0x180;
-        inline constexpr uintptr_t GradientTop = 0x140;
-        inline constexpr uintptr_t LightColor = 0x14C;
-        inline constexpr uintptr_t LightDirection = 0x158;
-        inline constexpr uintptr_t MoonPosition = 0x174;
-        inline constexpr uintptr_t OutdoorAmbient = 0xF0;
-        inline constexpr uintptr_t Sky = 0x1B8;
-        inline constexpr uintptr_t Source = 0x164;
-        inline constexpr uintptr_t SunPosition = 0x168;
+        inline constexpr uintptr_t GlobalShadows = 0x12C;
+        inline constexpr uintptr_t GradientBottom = 0x178;
+        inline constexpr uintptr_t GradientTop = 0x138;
+        inline constexpr uintptr_t LightColor = 0x144;
+        inline constexpr uintptr_t LightDirection = 0x150;
+        inline constexpr uintptr_t MoonPosition = 0x16C;
+        inline constexpr uintptr_t OutdoorAmbient = 0xE8;
+        inline constexpr uintptr_t Sky = 0x1B0;
+        inline constexpr uintptr_t Source = 0x15C;
+        inline constexpr uintptr_t SunPosition = 0x160;
     }
 
     namespace LinearVelocity {
@@ -482,7 +482,6 @@ namespace Offsets {
         inline constexpr uintptr_t NameStringCapacity = 0x18;
         inline constexpr uintptr_t NameStringLength = 0x10;
         inline constexpr uintptr_t NameStringStorage = 0x0;
-        inline constexpr uintptr_t PlayerMouse = 0x1330;
         inline constexpr uintptr_t StubOriginalImmediate = 0x5A;
         inline constexpr uintptr_t StubSize = 0x62;
         inline constexpr uintptr_t StubStateImmediate = 0x2;
@@ -523,7 +522,6 @@ namespace Offsets {
         inline constexpr uintptr_t NameStringCapacity = 0x18;
         inline constexpr uintptr_t NameStringLength = 0x10;
         inline constexpr uintptr_t NameStringStorage = 0x0;
-        inline constexpr uintptr_t PlayerMouse = 0x1330;
         inline constexpr uintptr_t StubOriginalImmediate = 0x7D;
         inline constexpr uintptr_t StubSize = 0x85;
         inline constexpr uintptr_t StubStateImmediate = 0x2;
@@ -566,7 +564,6 @@ namespace Offsets {
         inline constexpr uintptr_t NameStringCapacity = 0x18;
         inline constexpr uintptr_t NameStringLength = 0x10;
         inline constexpr uintptr_t NameStringStorage = 0x0;
-        inline constexpr uintptr_t PlayerMouse = 0x1330;
         inline constexpr uintptr_t StubOriginalImmediate = 0x64;
         inline constexpr uintptr_t StubSize = 0x6C;
         inline constexpr uintptr_t StubStateImmediate = 0x2;
@@ -602,7 +599,6 @@ namespace Offsets {
         inline constexpr uintptr_t NameStringCapacity = 0x18;
         inline constexpr uintptr_t NameStringLength = 0x10;
         inline constexpr uintptr_t NameStringStorage = 0x0;
-        inline constexpr uintptr_t PlayerMouse = 0x1330;
         inline constexpr uintptr_t RayDirection = 0xC;
         inline constexpr uintptr_t RayOrigin = 0x0;
         inline constexpr uintptr_t RaySize = 0x18;
@@ -623,27 +619,27 @@ namespace Offsets {
         inline constexpr uintptr_t Rotation = 0x1EC;
         inline constexpr uintptr_t Speed = 0x1F4;
         inline constexpr uintptr_t SpreadAngle = 0x1FC;
-        inline constexpr uintptr_t Texture = 0x1A8;
+        inline constexpr uintptr_t Texture = 0x1B8;
         inline constexpr uintptr_t TimeScale = 0x244;
         inline constexpr uintptr_t VelocityInheritance = 0x248;
         inline constexpr uintptr_t ZOffset = 0x24C;
     }
 
     namespace Player {
-        inline constexpr uintptr_t AccountAge = 0x4A4;
-        inline constexpr uintptr_t CameraMode = 0x4B8;
-        inline constexpr uintptr_t DisplayName = 0x260;
-        inline constexpr uintptr_t HealthDisplayDistance = 0x4E0;
+        inline constexpr uintptr_t AccountAge = 0x364;
+        inline constexpr uintptr_t CameraMode = 0x378;
+        inline constexpr uintptr_t DisplayName = 0x120;
+        inline constexpr uintptr_t HealthDisplayDistance = 0x3A0;
         inline constexpr uintptr_t LocalPlayer = 0x118;
-        inline constexpr uintptr_t LocaleId = 0x880;
-        inline constexpr uintptr_t MaxZoomDistance = 0x4B0;
-        inline constexpr uintptr_t MinZoomDistance = 0x4B4;
-        inline constexpr uintptr_t ModelInstance = 0x3E0;
-        inline constexpr uintptr_t Mouse = 0x1330;
-        inline constexpr uintptr_t NameDisplayDistance = 0x4F0;
-        inline constexpr uintptr_t Team = 0x420;
-        inline constexpr uintptr_t TeamColor = 0x4F8;
-        inline constexpr uintptr_t UserId = 0x458;
+        inline constexpr uintptr_t LocaleId = 0x740;
+        inline constexpr uintptr_t MaxZoomDistance = 0x370;
+        inline constexpr uintptr_t MinZoomDistance = 0x374;
+        inline constexpr uintptr_t ModelInstance = 0x2A0;
+        inline constexpr uintptr_t Mouse = 0x11F0;
+        inline constexpr uintptr_t NameDisplayDistance = 0x3B0;
+        inline constexpr uintptr_t Team = 0x2E0;
+        inline constexpr uintptr_t TeamColor = 0x3B8;
+        inline constexpr uintptr_t UserId = 0x318;
     }
 
     namespace PlayerConfigurer {
@@ -856,7 +852,7 @@ namespace Offsets {
         inline constexpr uintptr_t WaterReflectance = 0x1E8;
         inline constexpr uintptr_t WaterTransparency = 0x1EC;
         inline constexpr uintptr_t WaterWaveSize = 0x1F0;
-        inline constexpr uintptr_t WaterWaveSpeed = 0x1EC;
+        inline constexpr uintptr_t WaterWaveSpeed = 0x1F4;
     }
 
     namespace Textures {
@@ -871,11 +867,11 @@ namespace Offsets {
         inline constexpr uintptr_t ManualActivationOnly = 0x4A2;
         inline constexpr uintptr_t RequiresHandle = 0x4A3;
         inline constexpr uintptr_t TextureId = 0x348;
-        inline constexpr uintptr_t Tooltip = 0x458;
+        inline constexpr uintptr_t Tooltip = 0x450;
     }
 
     namespace UnionOperation {
-        inline constexpr uintptr_t AssetId = 0x2F8;
+        inline constexpr uintptr_t AssetId = 0x2E0;
     }
 
     namespace UserInputService {
