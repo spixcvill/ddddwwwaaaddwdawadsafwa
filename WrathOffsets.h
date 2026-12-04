@@ -303,7 +303,7 @@ namespace Offsets {
         inline constexpr uintptr_t UseJumpPower = 0x1DA;
         inline constexpr uintptr_t WalkTimer = 0x3F0;
         inline constexpr uintptr_t Walkspeed = 0x1C8;
-        inline constexpr uintptr_t WalkspeedCheck = 0x3A4;
+        inline constexpr uintptr_t WalkspeedCheck = 0x39C;
     }
 
     namespace Instance {
