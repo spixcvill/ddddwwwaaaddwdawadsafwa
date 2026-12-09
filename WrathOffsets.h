@@ -4,8 +4,8 @@
 // Roblox Version : version-70bb79661b974de9
 // Build Stamp    : 0x328FB7FF  Image Size : 0xA07E000
 // Total Offsets  : 677
-// Generated      : 2026-12-09 01:55:23
-// Dump Time      : 4.96 seconds
+// Generated      : 2026-12-09 10:21:46
+// Dump Time      : 6.46 seconds
 
 #include <cstdint>
 #include <string>
@@ -252,7 +252,7 @@ namespace Offsets {
         inline constexpr uintptr_t BackgroundColor3 = 0x2D8;
         inline constexpr uintptr_t BackgroundTransparency = 0x2FC;
         inline constexpr uintptr_t BorderColor3 = 0x2E4;
-        inline constexpr uintptr_t Image = 0x9B8;
+        inline constexpr uintptr_t Image = 0x9A8;
         inline constexpr uintptr_t LayoutOrder = 0x314;
         inline constexpr uintptr_t Position = 0x2A8;
         inline constexpr uintptr_t RichText = 0xB25;
@@ -274,7 +274,7 @@ namespace Offsets {
         inline constexpr uintptr_t DisplayDistanceType = 0x174;
         inline constexpr uintptr_t DisplayName = 0xA0;
         inline constexpr uintptr_t EvaluateStateMachine = 0x1D1;
-        inline constexpr uintptr_t FloorMaterial = 0x178;
+        inline constexpr uintptr_t FloorMaterial = 0x170;
         inline constexpr uintptr_t Health = 0x184;
         inline constexpr uintptr_t HealthDisplayDistance = 0x17C;
         inline constexpr uintptr_t HealthDisplayType = 0x180;
@@ -282,7 +282,7 @@ namespace Offsets {
         inline constexpr uintptr_t HumanoidRootPart = 0x5D0;
         inline constexpr uintptr_t HumanoidState = 0x8A8;
         inline constexpr uintptr_t HumanoidStateID = 0x20;
-        inline constexpr uintptr_t IsWalking = 0xA36;
+        inline constexpr uintptr_t IsWalking = 0xA2E;
         inline constexpr uintptr_t Jump = 0x1D4;
         inline constexpr uintptr_t JumpHeight = 0x198;
         inline constexpr uintptr_t JumpPower = 0x19C;
@@ -301,7 +301,7 @@ namespace Offsets {
         inline constexpr uintptr_t Sit = 0x1D7;
         inline constexpr uintptr_t TargetPoint = 0x140;
         inline constexpr uintptr_t UseJumpPower = 0x1D9;
-        inline constexpr uintptr_t WalkTimer = 0x3F0;
+        inline constexpr uintptr_t WalkTimer = 0x3E8;
         inline constexpr uintptr_t Walkspeed = 0x1C8;
         inline constexpr uintptr_t WalkspeedCheck = 0x39C;
     }
@@ -359,26 +359,26 @@ namespace Offsets {
     }
 
     namespace LuauVm {
-        inline constexpr uintptr_t GcTt = 0x0;
-        inline constexpr uintptr_t GlobalPages = 0x330;
+        inline constexpr uintptr_t GcTt = 0x1;
+        inline constexpr uintptr_t GlobalPages = 0x228;
         inline constexpr uintptr_t NodeKey = 0x10;
         inline constexpr uintptr_t NodeKeyTt = 0xC;
         inline constexpr uintptr_t NodeStride = 0x20;
         inline constexpr uintptr_t NodeValTt = 0xC;
         inline constexpr uintptr_t PageBlockSize = 0x24;
         inline constexpr uintptr_t PageSize = 0x20;
-        inline constexpr uintptr_t StateGlobal = 0x60;
-        inline constexpr uintptr_t StateGt = 0x78;
-        inline constexpr uintptr_t StateSlot = 0x3C0;
+        inline constexpr uintptr_t StateGlobal = 0x18;
+        inline constexpr uintptr_t StateGt = 0x68;
+        inline constexpr uintptr_t StateSlot = 0x4C0;
         inline constexpr uintptr_t StateVariant = 0x2;
-        inline constexpr uintptr_t StrtHash = 0x38;
-        inline constexpr uintptr_t StrtNuse = 0x40;
-        inline constexpr uintptr_t StrtSize = 0x2C;
+        inline constexpr uintptr_t StrtHash = 0x50;
+        inline constexpr uintptr_t StrtNuse = 0x68;
+        inline constexpr uintptr_t StrtSize = 0x58;
         inline constexpr uintptr_t TStringData = 0x18;
         inline constexpr uintptr_t TStringLen = 0x14;
         inline constexpr uintptr_t TStringNext = 0x8;
-        inline constexpr uintptr_t TableLsizenode = 0x5;
-        inline constexpr uintptr_t TableNode = 0x28;
+        inline constexpr uintptr_t TableLsizenode = 0x4;
+        inline constexpr uintptr_t TableNode = 0x10;
         inline constexpr uintptr_t TagString = 0x5;
         inline constexpr uintptr_t TagTable = 0x6;
     }
